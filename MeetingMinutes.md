@@ -15,7 +15,7 @@ Attended by Moaiz, Dilara, Katie, Cj, Kaeden
 * Checked in on User Stories => What was created and what needs to be created
 * Couple changes with Scrum details / roles
 * Completed all Additional events to implement
-
+* Few github clarifications
 
 
 **2025-11-05 Virtual Meeting (Teams)**
