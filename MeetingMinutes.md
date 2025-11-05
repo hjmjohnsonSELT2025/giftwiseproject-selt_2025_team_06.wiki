@@ -15,7 +15,6 @@ Attended by Moaiz, Dilara, Katie, Cj, Kaeden
 * Checked in on User Stories => What was created and what needs to be created
 * Couple changes with Scrum details / roles
 * Completed all Additional events to implement
-* Few github clarifications
 
 
 **2025-11-05 Virtual Meeting (Teams)**
@@ -26,4 +25,4 @@ Attended by Moaiz, Dilara, Riley, Cj, Kaeden
 * Notes on large scale events: Event table with gift giver and all recipients assigned to that giver
 * Important to note that it is very open on how we want to implement this portion
 * Budget assignment clarifications
-* 
+* Few github clarifications
