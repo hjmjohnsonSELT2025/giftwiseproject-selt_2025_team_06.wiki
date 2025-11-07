@@ -26,3 +26,14 @@ Attended by Moaiz, Dilara, Riley, Cj, Kaeden
 * Important to note that it is very open on how we want to implement this portion
 * Budget assignment clarifications
 * Few github clarifications
+
+
+
+**2025-11-07 In person Meeting**
+
+Attended by Dilara, Katie, Cj, Kaeden
+
+* Write out paper prototype of page
+* Confirm user stories and final requirements for sprints
+* Plan to make updates and changes to start off project in Github
+* Overview of Projects tab on Github
