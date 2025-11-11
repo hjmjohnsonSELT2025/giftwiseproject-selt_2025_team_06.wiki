@@ -35,5 +35,29 @@ Attended by Dilara, Katie, Cj, Kaeden
 
 * Write out paper prototype of page
 * Confirm user stories and final requirements for sprints
+* Plan to make updates and changes to start off project in Githubirements for sprints
 * Plan to make updates and changes to start off project in Github
 * Overview of Projects tab on Github
+
+
+
+**2025-11-10 In person Meeting**
+
+Attended by Dilara, Katie, Cj, Kaeden, Moaiz
+
+* Gone through all user stories, giving them points
+* Assigned first iteration assignments to everyone
+* Went over project overview and Projects page
+* Went over TDD and first project 
+* Overview of Projects tab on Github
+
+
+
+**2025-11-10 In person Meeting**
+
+Attended by Dilara, Katie, Cj, Kaeden, Moaiz
+
+* Gone through all user stories, giving them points
+* Assigned first iteration assignments to everyone
+* Went over project overview and Projects page
+* Went over TDD and first iteration set up
