@@ -61,3 +61,13 @@ Attended by Dilara, Katie, Cj, Kaeden, Moaiz
 * Assigned first iteration assignments to everyone
 * Went over project overview and Projects page
 * Went over TDD and first iteration set up
+
+
+
+**2025-11-12 In person Meeting**
+
+Attended by Dilara, Katie, Cj, Kaeden, Moaiz
+
+* Created additional user story for likes and dislikes 
+* Uploaded EER Diagrams for our backend structure for the first sprint
+* Couple clarifications on user stories and what to be completed by the first sprint
