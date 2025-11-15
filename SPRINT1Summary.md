@@ -16,6 +16,8 @@ For one thing though, now that our foundation is set as stated, we have our main
 <img width="1532" height="1206" alt="PaperProto_CreateAccount" src="https://github.com/user-attachments/assets/e1cf4dad-307b-4ca9-8bd3-1e6d3e694413" />
 
 ## Landing Page
+![IMG_3560](https://github.com/user-attachments/assets/8f7a915d-a146-4335-9b11-f7750e835b9d)
+
 
 
 ## Home Page (Initial)
