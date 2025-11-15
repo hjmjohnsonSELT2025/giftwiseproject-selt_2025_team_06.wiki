@@ -5,7 +5,7 @@ In short, the main problem was just getting started. A few changes to our schema
 For one thing though, now that our foundation is set as stated, we have our main user stories complete, the tests done for those, and now for the future, we have our layout that we can reference and (if need be) make small adjustments without complicating the other project too much. The EER Diagram is going to be a great reference for what information we can access and work with during this production. Besides that, communication has been great, and so that will also continue to help us as we mitigate these problems in the future.
 
 
-# Diagram
+# EER Diagram
 <img width="1066" height="841" alt="Sprint1_EERDiagram" src="https://github.com/user-attachments/assets/d45af0d6-3e96-40f1-b8a0-7cdff922b8be" />
 
 # UI/storyboard sketches
