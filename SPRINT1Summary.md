@@ -1,4 +1,4 @@
-For our Giftwise project, our first sprint had a little bit of a slow start, between deciding the roles, user stories, and route we wanted to take for this project, that preparation took a little more time than anticipated. As far as features go, the main baseline for our project has been completed. This being the foundation of our database being set, alongside our MVCs getting set up. The main pages all have their views, those being login, create account, and events page. Not all of our features were completed. We did not manage to get our landing page set up, nor is the create account page at full functionality yet. Simple adjustments that will be completed in the next sprint, given the foundation complete for this project.
+[text](url)For our Giftwise project, our first sprint had a little bit of a slow start, between deciding the roles, user stories, and route we wanted to take for this project, that preparation took a little more time than anticipated. As far as features go, the main baseline for our project has been completed. This being the foundation of our database being set, alongside our MVCs getting set up. The main pages all have their views, those being login, create account, and events page. Not all of our features were completed. We did not manage to get our landing page set up, nor is the create account page at full functionality yet. Simple adjustments that will be completed in the next sprint, given the foundation complete for this project.
 
 In short, the main problem was just getting started. A few changes to our schema as we started working on the tests lead to changes needed across all of those said tests. As well as some of our user stories were tricky to do without the completion of other user stories, leading to a little bit of a dependency to start. 
 
@@ -19,4 +19,5 @@ For one thing though, now that our foundation is set as stated, we have our main
 ## Create Account Page
 <img width="1532" height="1206" alt="PaperProto_CreateAccount" src="https://github.com/user-attachments/assets/e1cf4dad-307b-4ca9-8bd3-1e6d3e694413" />
 
-## Home Page (Initial)
+## Event Creation
+![Lo_Fi_Event_Creation](https://github.com/user-attachments/assets/093b35aa-71f8-4f86-bd75-92cd52b8810e)
