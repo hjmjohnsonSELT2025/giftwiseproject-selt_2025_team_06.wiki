@@ -1,4 +1,8 @@
-The summary should indicate whether all selected features were completed, what problems or issues were encountered, and what actions the team is taking to mitigate these problems in future iterations.
+General introduction. Where we are right now and whether all selected features were completed.
+
+What problems or issues were encountered.
+
+What actions the team is taking to mitigate these problems in future iterations.
 
 
 # Diagram
