@@ -74,7 +74,7 @@ Attended by Dilara, Katie, Cj, Kaeden, Moaiz
 
 
 
-**2025-11-12 In person Meeting**
+**2025-11-14 In person Meeting**
 
 Attended by Dilara, Katie, Cj
 
