@@ -84,5 +84,5 @@ Attended by Dilara, Katie, Cj
 
 Attended by Dilara, Katie, Kaeden, Moaiz
 
-
+* Brief meeting planning out our Sprint2
 
