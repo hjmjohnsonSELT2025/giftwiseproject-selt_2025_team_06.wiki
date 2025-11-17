@@ -1,1 +1,7 @@
-Welcome to the giftwiseproject-selt_2025_team_06 wiki!
+# SELT 2025 Group 6 Team Project
+## Giftwise
+
+## About
+
+
+## Group Members
