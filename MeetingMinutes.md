@@ -79,3 +79,10 @@ Attended by Dilara, Katie, Cj, Kaeden, Moaiz
 Attended by Dilara, Katie, Cj
 
 * Had a brief meeting about who is working on what
+
+**2025-11-17 In person Meeting**
+
+Attended by Dilara, Katie, Kaeden, Moaiz
+
+
+
