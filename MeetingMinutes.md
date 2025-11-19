@@ -80,9 +80,20 @@ Attended by Dilara, Katie, Cj
 
 * Had a brief meeting about who is working on what
 
+
+
 **2025-11-17 In person Meeting**
 
 Attended by Dilara, Katie, Kaeden, Moaiz
 
 * Brief meeting planning out our Sprint2
 
+
+
+**2025-11-19 In person Meeting**
+
+Attended by Dilara, Katie, Kaeden, CJ
+
+* Added a few more user stories for a few more events
+* Plan upcoming meeting for next week
+* Go over pages and what to work on next
