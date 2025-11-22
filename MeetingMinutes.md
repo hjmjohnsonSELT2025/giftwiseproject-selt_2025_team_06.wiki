@@ -97,3 +97,13 @@ Attended by Dilara, Katie, Kaeden, CJ
 * Added a few more user stories for a few more events
 * Plan upcoming meeting for next week
 * Go over pages and what to work on next
+
+
+
+**2025-11-22 Virtual Meeting**
+
+Attended by Dilara, Katie, CJ
+
+* Assign remaining user stories.
+* Broke down what needs to be done by the end of the week. 
+* Clarify with missing members what should be done.
