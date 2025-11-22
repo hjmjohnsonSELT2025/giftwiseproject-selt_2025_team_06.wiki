@@ -1,4 +1,4 @@
-##**Total Points Completed: 8**
+# **Total Points Completed: 8**
 
 For our Giftwise project, our first sprint had a little bit of a slow start, between deciding the roles, user stories, and route we wanted to take for this project, that preparation took a little more time than anticipated. As far as features go, the main baseline for our project has been completed. This being the foundation of our database being set, alongside our MVCs getting set up. The main pages all have their views, those being the landing page, login, create account, and event creation page. Not all of our features were completed. We did not manage to get the likes and dislikes story(a page where users can specify certain items they like and dislike). The users table schema didn't turn out how we had planned because of some miscommunication gaps. We plan to improve communication in the next sprint, including specifying a schema for tables beforehand and something that all people agree too so that all team members have the same version of the database.
 
