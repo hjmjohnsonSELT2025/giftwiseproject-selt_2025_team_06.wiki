@@ -1,15 +1,10 @@
 # **Total Points Completed: #**
 
-Overview
+Overview 
 
-For this sprint,
+For this sprint, each of us selected 1-2 features to complete. We focused on some UI enhancements, login/sign up details, new pages for events (home page), user preference selection page for getting what the each user likes / dislikes and user profile page. 
 
-Difficulties
-
-
-
-Future Plans
-
+In the next sprint, we plan to continue implementing more features, fix UI and make it look better.
 
 # EER Diagram (Updated)
 
