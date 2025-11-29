@@ -4,6 +4,8 @@ Overview
 
 For this sprint, each of us selected 1-2 features to complete. We focused on some UI enhancements, login/sign up details, new pages for events (home page), user preference selection page for getting what the each user likes / dislikes and user profile page. 
 
+This sprint included implementing the new Account Recovery flow, featuring the Recover Account page, Reset Password page, secure token generation, and controller logic. Database support for password-reset tokens and timestamps was added, along with a RecoveryMailer skeleton for future email delivery. Related Cucumber tests were updated to align with the new workflow.
+
 In the next sprint, we plan to continue implementing more features, fix UI and make it look better.
 
 # EER Diagram (Updated)
