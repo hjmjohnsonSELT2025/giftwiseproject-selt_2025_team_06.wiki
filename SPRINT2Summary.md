@@ -1,4 +1,4 @@
-# **Total Points Completed: #**
+# **Total Points Completed: 12**
 
 Overview 
 
