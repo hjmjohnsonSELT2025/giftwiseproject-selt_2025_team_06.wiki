@@ -9,6 +9,7 @@ This sprint included implementing the new Account Recovery flow, featuring the R
 In the next sprint, we plan to continue implementing more features, fix UI and make it look better.
 
 # EER Diagram
+<img width="1066" height="841" alt="Sprint1_EERDiagram" src="https://github.com/user-attachments/assets/d45af0d6-3e96-40f1-b8a0-7cdff922b8be" />
 
 # UI/storyboard sketches
 
