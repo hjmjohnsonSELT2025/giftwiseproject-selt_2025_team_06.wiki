@@ -1,5 +1,7 @@
 [Home](Home)  -  [Meeting Minutes](MeetingMinutes)  -  [SPRINT 1 Summary](SPRINT1Summary)  - [SPRINT 2 Summary](SPRINT2Summary) 
 
+___
+
 **2025-11-07 Project Summary**
 
 Our project is a web application that simplifies gift giving for holidays and special events. When users create their account, they will get the opportunity to apply their hobbies and other additional information about themselves for a generative LLM to help find and create gift ideas for themselves, based on their likes and dislikes. Users will also be able to add their own budget, allowing them to check how much they are spending as they buy gifts.
