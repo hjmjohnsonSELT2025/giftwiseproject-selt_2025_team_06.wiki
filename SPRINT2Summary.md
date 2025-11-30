@@ -1,3 +1,4 @@
+[Home](Home)  - [Project Summary](ProjectSummary)  -  [Meeting Minutes](MeetingMinutes)  -  [SPRINT 1 Summary](SPRINT1Summary)  
 # **Total Points Completed: 12**
 
 Overview 
