@@ -1,4 +1,6 @@
 # SELT 2025 Group 6 Team Project
+
+[Project Summary](ProjectSummary)  -  [Meeting Minutes](MeetingMinutes)  -  [SPRINT 1 Summary](SPRINT1Summary)  - [SPRINT 2 Summary](SPRINT2Summary) 
 ## Giftwise
 GiftWise is a collaborative gift-giving SaaS web application designed to help people plan, organize, and coordinate gifts for holidays, birthdays, and special events. The system tracks recipients, events, wish lists, purchases, and suggestions—making it easier for users to avoid duplicate gifts, remember what’s already been bought, and receive meaningful recommendations powered by a lightweight LLM API.
 
