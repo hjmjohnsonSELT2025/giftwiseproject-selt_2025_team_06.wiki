@@ -112,3 +112,13 @@ Attended by Dilara, Katie, CJ
 * Assign remaining user stories.
 * Broke down what needs to be done by the end of the week. 
 * Clarify with missing members what should be done.
+
+
+
+**2025-12-01 In person Meeting**
+
+Attended by Dilara, Katie, CJ
+
+* Confirm some changes with new branch. 
+* New DB Migrations being confirmed with group.
+* Decided on the CSS style to go with. 
