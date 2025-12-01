@@ -15,7 +15,7 @@ A few challenges were really based around the UI and backend. We had one table w
 In the next sprint, we plan to continue implementing more features, fix UI and make it look better. And most importantly, implement the AI model into our site to help pick out the best gifts for the events. The foundation is set for everything. Now is just the final implementations and changes to the UI to help it look more like a finalized product.
 
 # EER Diagram
-<img width="1066" height="841" alt="Sprint1_EERDiagram" src="https://github.com/user-attachments/assets/d45af0d6-3e96-40f1-b8a0-7cdff922b8be" />
+![IMG_3693](https://github.com/user-attachments/assets/ea278fb3-0061-4fb3-ac6d-9af32251b9ca)
 
 # UI/storyboard sketches
 
