@@ -122,3 +122,13 @@ Attended by Dilara, Katie, CJ
 * Confirm some changes with new branch. 
 * New DB Migrations being confirmed with group.
 * Decided on the CSS style to go with. 
+
+
+
+**2025-12-03 In person Meeting**
+
+Attended by Dilara, Katie, Kaeden, Moaiz, CJ
+
+* Updated status of all user stories.
+* Few migration changes.
+* Determine a time to meet with TA and a time to prepare for presentation. 
