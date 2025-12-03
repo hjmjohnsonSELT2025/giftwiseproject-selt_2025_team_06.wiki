@@ -9,7 +9,7 @@ Attended by Moaiz, Dilara, Katie, Cj, Kaeden
 
 * Discussed meeting times for project and agreed to brainstorm project ideas.
 
-
+---
 
 **2025-11-03 In person Meeting**
 
@@ -21,6 +21,7 @@ Attended by Moaiz, Dilara, Katie, Cj, Kaeden
 * Couple changes with Scrum details / roles
 * Completed all Additional events to implement
 
+---
 
 **2025-11-05 Virtual Meeting (Teams)**
 
@@ -32,7 +33,7 @@ Attended by Moaiz, Dilara, Riley, Cj, Kaeden
 * Budget assignment clarifications
 * Few github clarifications
 
-
+---
 
 **2025-11-07 In person Meeting**
 
@@ -44,7 +45,7 @@ Attended by Dilara, Katie, Cj, Kaeden
 * Plan to make updates and changes to start off project in Github
 * Overview of Projects tab on Github
 
-
+---
 
 **2025-11-10 In person Meeting**
 
@@ -56,7 +57,7 @@ Attended by Dilara, Katie, Cj, Kaeden, Moaiz
 * Went over TDD and first project 
 * Overview of Projects tab on Github
 
-
+---
 
 **2025-11-10 In person Meeting**
 
@@ -67,7 +68,7 @@ Attended by Dilara, Katie, Cj, Kaeden, Moaiz
 * Went over project overview and Projects page
 * Went over TDD and first iteration set up
 
-
+---
 
 **2025-11-12 In person Meeting**
 
@@ -77,7 +78,7 @@ Attended by Dilara, Katie, Cj, Kaeden, Moaiz
 * Uploaded EER Diagrams for our backend structure for the first sprint
 * Couple clarifications on user stories and what to be completed by the first sprint
 
-
+---
 
 **2025-11-14 In person Meeting**
 
@@ -85,7 +86,7 @@ Attended by Dilara, Katie, Cj
 
 * Had a brief meeting about who is working on what
 
-
+---
 
 **2025-11-17 In person Meeting**
 
@@ -93,7 +94,7 @@ Attended by Dilara, Katie, Kaeden, Moaiz
 
 * Brief meeting planning out our Sprint2
 
-
+---
 
 **2025-11-19 In person Meeting**
 
@@ -113,7 +114,7 @@ Attended by Dilara, Katie, CJ
 * Broke down what needs to be done by the end of the week. 
 * Clarify with missing members what should be done.
 
-
+---
 
 **2025-12-01 In person Meeting**
 
@@ -123,7 +124,7 @@ Attended by Dilara, Katie, CJ
 * New DB Migrations being confirmed with group.
 * Decided on the CSS style to go with. 
 
-
+---
 
 **2025-12-03 In person Meeting**
 
