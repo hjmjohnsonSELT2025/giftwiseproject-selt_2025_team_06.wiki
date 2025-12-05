@@ -133,3 +133,12 @@ Attended by Dilara, Katie, Kaeden, Moaiz, CJ
 * Updated status of all user stories.
 * Few migration changes.
 * Determine a time to meet with TA and a time to prepare for presentation. 
+
+---
+
+**2025-12-05 In person Meeting**
+
+Attended by Dilara, Katie, Moaiz, CJ
+
+* Continue working on final parts of project
+* Go over 3 pull requests and their modifications
