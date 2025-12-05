@@ -104,7 +104,7 @@ Attended by Dilara, Katie, Kaeden, CJ
 * Plan upcoming meeting for next week
 * Go over pages and what to work on next
 
-
+---
 
 **2025-11-22 Virtual Meeting**
 
