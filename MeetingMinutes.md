@@ -142,3 +142,13 @@ Attended by Dilara, Katie, Moaiz, CJ
 
 * Continue working on final parts of project
 * Go over 3 pull requests and their modifications
+
+---
+
+**2025-12-08 In person Meeting**
+
+Attended by Dilara, Katie, Moaiz, Kaeden, CJ
+
+* Break down last user stories needed to be completed 
+* Fix navbar concern
+* Preparing for final sprint
