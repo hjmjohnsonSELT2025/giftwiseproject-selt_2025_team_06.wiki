@@ -152,3 +152,11 @@ Attended by Dilara, Katie, Moaiz, Kaeden, CJ
 * Break down last user stories needed to be completed 
 * Fix navbar concern
 * Preparing for final sprint
+
+---
+
+**2025-12-10 In person Meeting**
+
+Attended by Katie, Kaeden, CJ
+
+* Plan over a meeting on Friday for final parts
