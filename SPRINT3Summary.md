@@ -1,0 +1,31 @@
+[Home](Home)  - [Project Summary](ProjectSummary)  -  [Meeting Minutes](MeetingMinutes)  -  [SPRINT 1 Summary](SPRINT1Summary)  -  [SPRINT 2 Summary](SPRINT2Summary) 
+
+___
+
+# **Total Points Completed: #**
+
+Overview 
+
+For this sprint, 
+
+# EER Diagram
+
+
+# UI/storyboard sketches
+
+## Landing Page
+![IMG_3560](https://github.com/user-attachments/assets/8f7a915d-a146-4335-9b11-f7750e835b9d)
+
+## Login Page
+<img width="1526" height="1206" alt="PaperProto_Login" src="https://github.com/user-attachments/assets/5bcae0a8-1fdf-43f8-859a-bfa528c1da78" />
+
+## Create Account Page
+<img width="1532" height="1206" alt="PaperProto_CreateAccount" src="https://github.com/user-attachments/assets/e1cf4dad-307b-4ca9-8bd3-1e6d3e694413" />
+
+## Event Creation
+![Lo_Fi_Event_Creation](https://github.com/user-attachments/assets/093b35aa-71f8-4f86-bd75-92cd52b8810e)
+
+## User Preferences Selection
+![IMG_3684](https://github.com/user-attachments/assets/4edd4f17-1466-476b-902f-0ee7c78d6941)
+
+## Additional Sketches?
