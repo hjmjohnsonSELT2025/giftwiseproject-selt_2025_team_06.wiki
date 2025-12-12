@@ -160,3 +160,14 @@ Attended by Dilara, Katie, Moaiz, Kaeden, CJ
 Attended by Katie, Kaeden, CJ
 
 * Plan over a meeting on Friday for final parts
+
+---
+
+**2025-12-12 Virtual Meeting**
+
+Attended by Katie, Kaeden, CJ, Dilara, Moaiz
+
+* Last minute changes to database
+* Deciding which user stories to prioritize completing
+* Preparing some final parts
+* Creating final pull requests
