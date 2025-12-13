@@ -9,7 +9,7 @@ Overview
 For this sprint, 
 
 # EER Diagram
-
+<img width="1148" height="793" alt="Sprint3_EER" src="https://github.com/user-attachments/assets/5c898b5e-b629-457b-86cf-dc0be253da83" />
 
 # UI/storyboard sketches
 
