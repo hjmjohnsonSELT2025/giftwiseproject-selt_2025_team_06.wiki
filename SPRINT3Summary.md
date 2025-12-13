@@ -2,11 +2,15 @@
 
 ___
 
-# **Total Points Completed: #**
-
-Overview 
+# **Total Points Completed: 26**
 
 For this sprint, 
+
+This sprint included
+
+A few challenges we faced included
+
+Some lessons learned from this project was 
 
 # EER Diagram
 <img width="1148" height="793" alt="Sprint3_EER" src="https://github.com/user-attachments/assets/5c898b5e-b629-457b-86cf-dc0be253da83" />
@@ -28,4 +32,8 @@ For this sprint,
 ## User Preferences Selection
 ![IMG_3684](https://github.com/user-attachments/assets/4edd4f17-1466-476b-902f-0ee7c78d6941)
 
-## Additional Sketches?
+## Gifts Page
+![image-20251213-175909-2d8d3d47](https://github.com/user-attachments/assets/111952c1-6153-4ba2-b928-ad940a8f5733)
+
+## Account Page
+![image-20251213-175929-65d46d69](https://github.com/user-attachments/assets/2114b458-01ff-4cdd-aac7-ade6c2af6063)
