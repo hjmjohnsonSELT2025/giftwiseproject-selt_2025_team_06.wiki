@@ -2,7 +2,7 @@
 
 ___
 
-# **Total Points Completed: 27**
+# **Total Points Completed: 28**
 
 For this sprint, 
 
