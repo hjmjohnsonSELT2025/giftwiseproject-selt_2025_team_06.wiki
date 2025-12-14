@@ -47,4 +47,5 @@ Some lessons learned from this project was the importance of user stories. They 
 ![image](https://github.com/user-attachments/assets/59891450-b6d8-4f53-ae4c-6be9a02878e1)
 
 ## AI Gift Generation
+![IMG_3775](https://github.com/user-attachments/assets/e23da20a-1413-48b7-8632-f16183220318)
 
