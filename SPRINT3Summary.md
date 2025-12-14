@@ -4,13 +4,15 @@ ___
 
 # **Total Points Completed: 28**
 
-For this sprint, 
+Overview
 
-This sprint included
+For this sprint, we worked on the final iteration of our project, and thus the major components were finalized, polished, and prepared. While there were a few parts we were unable to get to and another few that were not fully polished, everything in the end is functional and working. 
 
-A few challenges we faced included
+This sprint included communication between all of our users. Creating events and inviting / viewing the users that join the events. Adding friends to help as both a QOL when organizing events and a means to get in touch with other people through this site. The gifts page details gifts entered from users across the world, and allow for different perspectives and events to favorite and ignore, allowing for gift givers to get a better idea of what it is each user wants. Lastly, the AI implementation of an LLM to help the user pick out events based on the preferences given by the user. All in all, making it an easier way to find gifts to get for people. 
 
-Some lessons learned from this project was 
+A few challenges we faced included database management. Finding a perfect schema that worked for what we were trying to accomplish. CSS was a smaller but still important challenge, as the start of the third iteration saw a vast difference in CSS styles across pages. So determining the style we wanted took a little bit. Lastly, the AI service took some time to integrate, alongside the communication with the server.
+
+Some lessons learned from this project was the importance of user stories. They help answer the plentiful "what ifs". And even then, they sometimes don't cover everything, which could be a result of rushed planning. In short, the beginning of the project is the most important, as it results in the ending being not nearly as stressful or frustrating. 
 
 # EER Diagram
 <img width="1148" height="793" alt="Sprint3_EER" src="https://github.com/user-attachments/assets/5c898b5e-b629-457b-86cf-dc0be253da83" />
