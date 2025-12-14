@@ -2,7 +2,7 @@
 
 ___
 
-# **Total Points Completed: 26**
+# **Total Points Completed: 27**
 
 For this sprint, 
 
@@ -37,3 +37,10 @@ Some lessons learned from this project was
 
 ## Account Page
 ![image-20251213-175929-65d46d69](https://github.com/user-attachments/assets/2114b458-01ff-4cdd-aac7-ade6c2af6063)
+
+## Change Password Page
+![image](https://github.com/user-attachments/assets/25647e00-3a73-49bb-b701-dccd3914ac3b)# 
+
+## Attendees Page
+![image](https://github.com/user-attachments/assets/59891450-b6d8-4f53-ae4c-6be9a02878e1)
+
