@@ -31,7 +31,7 @@ Some lessons learned from this project was the importance of user stories. They 
 ## Event Creation
 ![Lo_Fi_Event_Creation](https://github.com/user-attachments/assets/093b35aa-71f8-4f86-bd75-92cd52b8810e)
 
-**View Events**
+## View Events
 
 ![PHOTO-2025-12-14-17-20-36](https://github.com/user-attachments/assets/bd891e6f-94ba-48f9-86fa-35d9d518bf7c)
 
